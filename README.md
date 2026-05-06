@@ -57,7 +57,7 @@ Backend checks faq_data.json
 ### 1. Clone or Download the Project
 
 ```bash
-git clone https://github.com/your-username/CodeAlpha_Gemini_Chatbot.git
+git clone https://github.com/geekyfromgreek/Codealpha-FAQ-chatbot-by-nakul-karpe.git
 cd CodeAlpha_Gemini_Chatbot
 ```
 
@@ -117,6 +117,6 @@ Go to: **http://127.0.0.1:5000**
 
 ## 👨‍💻 Author
 
-**Your Name**  
+**Nakul Karpe**  
 CodeAlpha Intern  
 _Built with ❤️ using Flask and Gemini AI_
