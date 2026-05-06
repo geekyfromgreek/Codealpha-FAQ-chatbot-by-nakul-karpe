@@ -1,0 +1,68 @@
+{
+    "questions": [
+        {
+            "pattern": "what is codealpha",
+            "answer": "CodeAlpha is a platform that provides internship opportunities and hands-on projects for students to build real-world technical skills."
+        },
+        {
+            "pattern": "who created you",
+            "answer": "I was built as a CodeAlpha internship project by an engineering student using Python Flask and Google Gemini AI."
+        },
+        {
+            "pattern": "who made you",
+            "answer": "I was built as a CodeAlpha internship project by an engineering student using Python Flask and Google Gemini AI."
+        },
+        {
+            "pattern": "what is your name",
+            "answer": "I'm CodeAlpha AI — a smart FAQ chatbot powered by Google's Gemini model!"
+        },
+        {
+            "pattern": "how to install flask",
+            "answer": "You can install Flask by running: pip install flask"
+        },
+        {
+            "pattern": "what is flask",
+            "answer": "Flask is a lightweight Python web framework used to build web applications. It's simple and great for beginners."
+        },
+        {
+            "pattern": "what is gemini",
+            "answer": "Gemini is Google's family of advanced AI models. This chatbot uses the gemini-1.5-flash model for generating responses."
+        },
+        {
+            "pattern": "what is gemini api",
+            "answer": "The Gemini API allows developers to integrate Google's generative AI models into their applications for tasks like text generation and Q&A."
+        },
+        {
+            "pattern": "what is python",
+            "answer": "Python is a beginner-friendly programming language widely used in web development, AI, data science, and automation."
+        },
+        {
+            "pattern": "what is an api",
+            "answer": "API stands for Application Programming Interface. It lets two software systems communicate with each other."
+        },
+        {
+            "pattern": "how does this chatbot work",
+            "answer": "I first check a local FAQ database for your question. If I don't find a match, I send your question to Google's Gemini AI for a smart response."
+        },
+        {
+            "pattern": "what can you do",
+            "answer": "I can answer frequently asked questions from my local database and also generate AI-powered responses for anything else using Gemini!"
+        },
+        {
+            "pattern": "hello",
+            "answer": "Hey there! 👋 How can I help you today?"
+        },
+        {
+            "pattern": "hi",
+            "answer": "Hi! Welcome to CodeAlpha AI. Feel free to ask me anything!"
+        },
+        {
+            "pattern": "thanks",
+            "answer": "You're welcome! Let me know if you have more questions. 😊"
+        },
+        {
+            "pattern": "bye",
+            "answer": "Goodbye! Have a great day! 👋"
+        }
+    ]
+}

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeAlpha Chatbot | AI Assistant</title>
+    <!-- Linking our CSS from the static folder -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <!-- Google Fonts for a clean look -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <div class="main-wrapper">
+        <div class="chat-card">
+            <!-- Header section -->
+            <div class="chat-header">
+                <div class="header-info">
+                    <div class="status-dot"></div>
+                    <div>
+                        <h2>CodeAlpha AI</h2>
+                        <p>Always Online</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- This is where the messages will pop up -->
+            <div id="chat-display" class="chat-display">
+                <div class="message bot-message">
+                    Hello! I'm your CodeAlpha FAQ assistant. How can I help you today?
+                </div>
+            </div>
+
+            <!-- Input area at the bottom -->
+            <div class="chat-input-area">
+                <input type="text" id="user-input-field" placeholder="Ask me something..." autocomplete="off">
+                <button id="send-button">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Linking our JavaScript -->
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
