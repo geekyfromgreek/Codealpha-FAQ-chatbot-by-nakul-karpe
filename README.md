@@ -8,7 +8,7 @@ This project was created as part of the **CodeAlpha Internship Program**.
 ## 📌 Features
 
 - 🔍 Checks local FAQ database before calling the API (saves tokens!)
-- 🤖 Uses Google Gemini 1.5 Flash for intelligent responses
+- 🤖 Uses Google Gemini 2.5 Flash for intelligent responses
 - 🌙 Modern dark-themed chat interface
 - ⚡ Lightweight — no database, no heavy frameworks
 - 📱 Responsive design (works on mobile too)
